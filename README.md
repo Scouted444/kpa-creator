@@ -21,7 +21,7 @@ Unchanged packages rebuild **byte-for-byte identical**, so opening and saving a 
 [GitHub Actions run](../../actions) (artifact *KPA-Creator-windows*) or from
 [Releases](../../releases), then double-click it.
 
-**Any computer with Python 3.9+:**
+**Any computer with Python 3.10+:**
 
 ```
 git clone https://github.com/Scouted444/kpa-creator

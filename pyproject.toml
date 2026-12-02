@@ -7,7 +7,7 @@ name = "kpa-creator"
 version = "1.0.0"
 description = "Open, edit and rebuild VTech KidiZoom Smartwatch app packages (.KPA)"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = []
 
 [project.optional-dependencies]
