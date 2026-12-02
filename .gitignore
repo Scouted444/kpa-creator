@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+build/
+dist/
+*.spec
+*.egg-info/
+# Keep VTech packages and anything decoded from them out of the repo
+*.kpa
+*.KPA
+*_project/
+modified/

@@ -1,8 +1,9 @@
-from kpa import KPAFile
+"""Start KPA Creator.
 
-filename = input("KPA file: ")
+    python main.py              opens the window app
+    python main.py info X.KPA   command line (see: python main.py --help)
+"""
+from kpa_creator.cli import main
 
-kpa = KPAFile(filename)
-
-kpa.info()
-kpa.extract_pngs("output")
+if __name__ == "__main__":
+    raise SystemExit(main())

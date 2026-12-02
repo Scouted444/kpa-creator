@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kpa-creator"
+version = "1.0.0"
+description = "Open, edit and rebuild VTech KidiZoom Smartwatch app packages (.KPA)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+images = ["Pillow"]
+test = ["pytest"]
+
+[project.scripts]
+kpa-creator = "kpa_creator.cli:main"
+
+[tool.setuptools]
+packages = ["kpa_creator"]
